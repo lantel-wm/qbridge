@@ -1,0 +1,3 @@
+[submodule "deps/qlib"]
+	path = deps/qlib
+	url = https://github.com/microsoft/qlib.git
