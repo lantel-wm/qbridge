@@ -1,0 +1,6 @@
+pyqlib
+akshare
+
+# macOS note:
+# LightGBM in the qlib stack also needs OpenMP from conda/homebrew,
+# e.g. `conda install -n qlib llvm-openmp` or `brew install libomp`.
